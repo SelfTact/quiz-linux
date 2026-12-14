@@ -1,0 +1,341 @@
+/* estilo base da pagina */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: #0d1117;
+    color: #e6edf3;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+main {
+    flex: 1;
+}
+
+/* barra do topo */
+.topo {
+    background-color: #090c10;
+    border-bottom: 1px solid #1f3d2b;
+    padding: 14px 0;
+}
+
+.marcaTerminal {
+    font-family: "Courier New", Courier, monospace;
+    font-weight: 700;
+    font-size: 1rem;
+    color: #39d353;
+}
+
+.usuarioTopo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 0.9rem;
+    color: #e6edf3;
+}
+
+.linkSair {
+    color: #9ca3af;
+    text-decoration: underline;
+}
+
+.linkSair:hover,
+.linkSair:focus {
+    color: #39d353;
+    outline: none;
+}
+
+/* caixas principais */
+.caixa {
+    background-color: #161b22;
+    border: 1px solid #2b3440;
+    border-radius: 12px;
+    padding: 24px 20px;
+    width: 100%;
+}
+
+.caixaEstreita {
+    max-width: 460px;
+}
+
+.caixaQuiz {
+    max-width: 780px;
+}
+
+/* textos e titulos */
+.tituloPagina {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.tituloSecao {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.subtitulo {
+    color: #9ca3af;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+/* campos do formulario */
+.form-label {
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: #e6edf3;
+}
+
+.form-control,
+.form-select {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    color: #e6edf3;
+}
+
+.form-control:hover,
+.form-select:hover {
+    border-color: #39d353;
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    background-color: #0d1117;
+    color: #ffffff;
+    border-color: #39d353;
+    box-shadow: 0 0 0 0.2rem rgba(57, 211, 83, 0.25);
+}
+
+/* mensagens de erro */
+.msgErro {
+    display: block;
+    color: #f87171;
+    font-size: 0.85rem;
+    margin-top: 4px;
+    min-height: 18px;
+}
+
+.alertaErro {
+    background-color: #2b1417;
+    border: 1px solid #dc2626;
+    color: #fca5a5;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+/* botoes */
+.btnPrincipal {
+    background-color: #238636;
+    border: 1px solid #2ea043;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+.btnPrincipal:hover,
+.btnPrincipal:focus {
+    background-color: #2ea043;
+    border-color: #39d353;
+    color: #ffffff;
+    box-shadow: 0 0 0 0.2rem rgba(57, 211, 83, 0.25);
+}
+
+.btnSecundario {
+    background-color: #21262d;
+    border: 1px solid #30363d;
+    color: #e6edf3;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 8px;
+}
+
+.btnSecundario:hover,
+.btnSecundario:focus {
+    background-color: #30363d;
+    border-color: #8b949e;
+    color: #ffffff;
+    box-shadow: 0 0 0 0.2rem rgba(139, 148, 158, 0.2);
+}
+
+/* progresso e cabecalho da pergunta */
+.infoAndamento {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    color: #9ca3af;
+    margin-bottom: 8px;
+}
+
+.barraProgresso {
+    width: 100%;
+    height: 12px;
+    accent-color: #39d353;
+    margin-bottom: 16px;
+}
+
+.etiquetaCategoria {
+    display: inline-block;
+    background-color: #12281c;
+    border: 1px solid #238636;
+    color: #39d353;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 16px;
+    margin-bottom: 12px;
+}
+
+.enunciado {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 18px;
+    overflow-wrap: break-word;
+}
+
+/* botoes das alternativas */
+.gradeAlternativas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.btnAlternativa {
+    width: 100%;
+    text-align: left;
+    background-color: #0d1117;
+    border: 1.5px solid #30363d;
+    border-radius: 10px;
+    padding: 14px 16px;
+    font-size: 0.95rem;
+    color: #e6edf3;
+    cursor: pointer;
+    overflow-wrap: break-word;
+}
+
+.btnAlternativa:hover:not(:disabled),
+.btnAlternativa:focus:not(:disabled) {
+    border-color: #39d353;
+    background-color: #122117;
+    outline: none;
+    box-shadow: 0 0 0 0.2rem rgba(57, 211, 83, 0.2);
+}
+
+.btnAlternativa:disabled {
+    cursor: default;
+    opacity: 0.75;
+}
+
+.btnAlternativa.correta {
+    background-color: #132e1e;
+    border-color: #39d353;
+    color: #86efac;
+    font-weight: 600;
+    opacity: 1;
+}
+
+.btnAlternativa.incorreta {
+    background-color: #2b1417;
+    border-color: #ef4444;
+    color: #fca5a5;
+    font-weight: 600;
+    opacity: 1;
+}
+
+/* explicacao e botao proxima */
+.caixaExplicacao {
+    background-color: #0d1117;
+    border-left: 4px solid #39d353;
+    padding: 12px 14px;
+    border-radius: 6px;
+    font-size: 0.92rem;
+    color: #d1d5db;
+    margin-bottom: 18px;
+}
+
+.areaBotaoProxima {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.areaBotaoProxima .btnPrincipal {
+    width: 100%;
+}
+
+/* tela de resultado e tabela */
+.textoResumo {
+    font-size: 1.15rem;
+    color: #d1d5db;
+}
+
+.percentualGrande {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #39d353;
+    line-height: 1.1;
+    margin: 8px 0 4px;
+}
+
+.classificacaoTexto {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.tabelaTentativas {
+    font-size: 0.88rem;
+}
+
+.tabelaTentativas tr.melhorTentativa>td {
+    background-color: #132e1e;
+    color: #86efac;
+    font-weight: 600;
+}
+
+.notaTabela {
+    font-size: 0.82rem;
+    color: #9ca3af;
+}
+
+/* rodape */
+.rodape {
+    text-align: center;
+    padding: 16px;
+    color: #8b949e;
+    font-size: 0.85rem;
+}
+
+.rodape p {
+    margin: 0;
+}
+
+/* ajuste para telas de computador */
+@media (min-width: 768px) {
+    .caixa {
+        padding: 32px;
+    }
+
+    .gradeAlternativas {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .areaBotaoProxima .btnPrincipal {
+        width: auto;
+        min-width: 140px;
+    }
+}
